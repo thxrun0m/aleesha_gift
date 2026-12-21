@@ -25,7 +25,11 @@ giftButton.addEventListener("click", () => {
   giftButton.classList.add("open");
   surpriseMessage.hidden = false;
   giftButton.setAttribute("aria-label", "Birthday gift opened");
+
   celebrate(120);
+
+  // Automatically play birthday music
+  startMelody();
 });
 
 celebrateButton.addEventListener("click", () => {
