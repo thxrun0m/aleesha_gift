@@ -3,7 +3,7 @@ const giftButton = document.getElementById("giftButton");
 const surpriseMessage = document.getElementById("surpriseMessage");
 const celebrateButton = document.getElementById("celebrateButton");
 const musicButton = document.getElementById("musicButton");
-const musicLabel = document.getElementById("musicLabel");
+const birthdayMusic = document.getElementById("birthdayMusic");
 
 const confettiColours = ["#ff75a8", "#ffd66e", "#9b8af6", "#72d6c3", "#ff9e78", "#ffffff"];
 
@@ -39,9 +39,18 @@ let musicTimer = null;
 let noteIndex = 0;
 let musicPlaying = false;
 const melody = [
-  [523.25, 0.22], [659.25, 0.22], [783.99, 0.38], [659.25, 0.22],
-  [698.46, 0.22], [783.99, 0.22], [880.00, 0.42], [783.99, 0.22],
-  [659.25, 0.22], [587.33, 0.22], [523.25, 0.42], [0, 0.22]
+  [392, 0.35], [392, 0.35], [440, 0.7],
+  [392, 0.7], [523.25, 0.7], [493.88, 1],
+
+  [392, 0.35], [392, 0.35], [440, 0.7],
+  [392, 0.7], [587.33, 0.7], [523.25, 1],
+
+  [392, 0.35], [392, 0.35], [783.99, 0.7],
+  [659.25, 0.7], [523.25, 0.7], [493.88, 0.7],
+  [440, 1],
+
+  [698.46, 0.35], [698.46, 0.35], [659.25, 0.7],
+  [523.25, 0.7], [587.33, 0.7], [523.25, 1]
 ];
 
 function playNote(frequency, duration) {
