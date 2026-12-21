@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff75a8">
+  <meta name="description" content="A colourful birthday surprise for Aleesha!">
+  <title>Happy Birthday, Aleesha! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Aleesha birthday home">✨ For Aleesha</a>
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">Play music</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="floating-bubble bubble-one">♡</div>
+      <div class="floating-bubble bubble-two">✦</div>
+      <div class="floating-bubble bubble-three">✿</div>
+      <div class="hero-content">
+        <p class="eyebrow">A little celebration made with Sis</p>
+        <h1>Happy Birthday,<br><span>Aleesha!</span></h1>
+        <p class="hero-copy">Today is all about you — your smile, your dreams, and all the happiness you bring to everyone around you.</p>
+        <a class="primary-button" href="#surprise">Open your surprise <span>♡</span></a>
+        <div class="cake" aria-label="Birthday cake illustration">
+          <div class="candle"><i></i></div>
+          <div class="icing"></div>
+          <div class="cake-top"></div>
+          <div class="cake-body"><span>♡</span><span>✦</span><span>♡</span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="scroll-note">Scroll down for your birthday magic ↓</p>
+      </div>
+    </section>
+
+    <section class="message-section section-wrap">
+      <div class="section-heading">
+        <span class="section-kicker">A note for you</span>
+        <h2>Dear Aleesha,</h2>
+      </div>
+      <article class="letter-card">
+        <div class="letter-sticker">💌</div>
+        <p>Wishing you a day filled with laughter, sweet surprises, and moments you’ll want to remember forever. May this new year of your life bring you confidence to chase your dreams, courage for every new adventure, and countless reasons to smile.</p>
+        <p>Keep being your wonderful, one-of-a-kind self. You deserve all the good things coming your way!</p>
+        <p class="signature">With lots of love <span>♡</span></p>
+      </article>
+    </section>
+
+    <section class="gallery-section section-wrap" id="memories">
+      <div class="section-heading">
+        <span class="section-kicker">Little moments, big memories</span>
+        <h2>Our happy <span>memories</span> 📸</h2>
+              </div>
+      <div class="gallery-grid">
+        <figure class="photo-card photo-tall">
+          <img src="assets/photos/photo1.jpg" alt="A favourite memory with Aleesha" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder"><span>📷</span/b>><<<small>Add photo1.jpg</small></div>
+          <figcaption>Good times together 🌈</figcaption>
+        </figure>
+        <figure class="photo-card photo-offset">
+          <img src="assets/photos/photo2.jpg" alt="A fun memory with Aleesha" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder"><span>🌷</span><b>A lovely moment</b><small>Add photo2.jpg</small></div>
+          <figcaption>Sweetest smile ✨</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/photos/photo3.jpg" alt="A memorable celebration with Aleesha" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder"><span>🎀</span><b>One to remember</b><small>Add photo3.jpg</small></div>
+          <figcaption>Forever a favourite 💕</figcaption>
+        </figure>
+      </div>
+        </section>
+
+    <section class="surprise-section" id="surprise">
+      <div class="surprise-inner">
+        <span class="section-kicker">Psst… there’s something for you</span>
+        <h2>A tiny box of <span>birthday magic</span> 🎁</h2>
+        <p>Make a wish, take a breath, and tap the gift!</p>
+        <button class="gift-button" id="giftButton" type="button" aria-label="Open your birthday gift">
+          <span class="gift-bow"></span><span class="gift-lid"></span><span class="gift-box"></span><span class="gift-ribbon"></span>
+        </button>
+        <div class="surprise-message" id="surpriseMessage" aria-live="polite" hidden>
+          <div class="big-heart">💖</div>
+          <h3>You are One of a kind ✨ </h3>
+          <p>May your jorney be filled with light, laugther, and everthing your heart dreams of. Happy Birthday...! 🎂</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <div class="closing-card">
+        <div class="sparkle-row"></div>
+        <h2>Keep shining </h2>
+        <p>Here’s to another year of beautiful memories and amazing adventures.</p>
+        <button class="secondary-button" id="celebrateButton" type="button">Celebrate again 🎉</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with <span>♥</span> especially for Aleesha</footer>
+  <script src="script.js"></script>
+</body>
+</html>
